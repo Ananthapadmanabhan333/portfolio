@@ -1,4 +1,4 @@
-# 🚀 Ananthapadmanabhan D S — Elite Portfolio
+# 🚀 Ananthapadmanabhan D S — Portfolio
 
 <div align="center">
 
